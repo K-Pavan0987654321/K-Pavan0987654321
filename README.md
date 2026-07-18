@@ -3,9 +3,8 @@
 ### Python Developer | AI & Data Analytics Enthusiast | SQL | DevOps Learner
 
 📍 Andhra Pradesh, India  
-📧 your-email@gmail.com  
+📧 pavan.py96@gmail.com 
 💼 LinkedIn: https://linkedin.com/in/your-linkedin  
-🌐 Portfolio: https://your-portfolio-link.com
 
 ---
 
@@ -116,28 +115,14 @@ Weather application that fetches live weather data using APIs.
 
 ---
 
-# 📈 GitHub Stats
-
-<!-- GitHub Stats -->
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true)
-
-<!-- Streak -->
-![GitHub Streak](https://streak-stats.demolab.com?user=YOUR_USERNAME)
-
-<!-- Languages -->
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact)
-
----
 
 # 📫 Connect With Me
 
 💼 LinkedIn: https://linkedin.com/in/your-linkedin
 
-📧 Email: your-email@gmail.com
+📧 Email: pavan.py96@gmail.com
 
-🌐 Portfolio: https://your-portfolio-link.com
 
----
 
 ## 💡 Quote
 
